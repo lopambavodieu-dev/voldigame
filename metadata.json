@@ -1,0 +1,8 @@
+{
+  "name": "Remix KINSHASA 2077 : L\u0027ÉVEIL DE L\u0027IA",
+  "description": "Jeu vidéo d\u0027action-aventure 3D cyberpunk afro-futuriste dans Kinshasa en 2077.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
